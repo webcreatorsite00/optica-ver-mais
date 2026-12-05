@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Óptica ver + | Qualidade na sua visão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --turquesa: #18a5b4;
+      --turquesa-escura: #117f8c;
+      --turquesa-clara: #e9f8fa;
+      --magenta: #c81d6c;
+      --magenta-escura: #a31456;
+      --magenta-clara: #fceaf3;
+      --marinho: #1b1846;
+      --marinho-suave: #4a4869;
+      --fundo: #ffffff;
+      --superficie: #f8fafc;
+      --borda: #e4e7ee;
+      --sombra: 0 12px 30px rgba(27, 24, 70, 0.06);
+      --sombra-hover: 0 18px 38px rgba(27, 24, 70, 0.11);
+      --raio: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--fundo);
+      color: var(--marinho);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .fonte-marca {
+      font-family: 'Fraunces', Georgia, serif;
+      font-style: italic;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Barra de topo */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--borda);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--marinho);
+    }
+
+    .brand-wordmark {
+      font-family: 'Fraunces', Georgia, serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1.45rem;
+      color: var(--turquesa);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-plus {
+      color: var(--magenta);
+      font-style: normal;
+      font-weight: 700;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--marinho-suave);
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--turquesa-escura);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-primario {
+      background-color: var(--magenta);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(200, 29, 108, 0.24);
+    }
+
+    .btn-primario:hover {
+      background-color: var(--magenta-escura);
+      transform: translateY(-1px);
+    }
+
+    .btn-secundario {
+      background-color: var(--turquesa-clara);
+      color: var(--turquesa-escura);
+      border: 1px solid rgba(24, 165, 180, 0.28);
+    }
+
+    .btn-secundario:hover {
+      background-color: #d6f1f5;
+      transform: translateY(-1px);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--superficie);
+      border: 1px solid var(--borda);
+      border-radius:
